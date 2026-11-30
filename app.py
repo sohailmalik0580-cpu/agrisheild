@@ -22,9 +22,9 @@ if str(SRC_DIR) not in sys.path:
 from realtime import build_realtime_district_features  # noqa: E402
 from train import apply_platt_calibration, assign_risk_tier, compute_treeshap  # noqa: E402
 
-SMOKE_BUNDLE_PATH = ROOT_DIR / "models" / "agrishield_pakistan_bundle.joblib"
-SMOKE_RT_BUNDLE_PATH = ROOT_DIR / "models" / "agrishield_smoke_fire_weather_bundle.joblib"
-FIRE_BUNDLE_PATH = ROOT_DIR / "models" / "agrishield_fire_bundle.joblib"
+SMOKE_BUNDLE_PATH = ROOT_DIR / "model" / "agrishield_pakistan_bundle.joblib"
+SMOKE_RT_BUNDLE_PATH = ROOT_DIR / "model" / "agrishield_smoke_fire_weather_bundle.joblib"
+FIRE_BUNDLE_PATH = ROOT_DIR / "model" / "agrishield_fire_bundle.joblib"
 DISTRICTS_PARQUET_PATH = ROOT_DIR / "data" / "pakistan_districts_features.parquet"
 DISTRICTS_GEOJSON_PATH = ROOT_DIR / "data" / "pakistan_districts.geojson"
 REPORTS_DIR = ROOT_DIR / "reports"
