@@ -28,7 +28,7 @@ FIRE_BUNDLE_PATH = ROOT_DIR / "models" / "agrishield_fire_bundle.joblib"
 DISTRICTS_PARQUET_PATH = ROOT_DIR / "data" / "pakistan_districts_features.parquet"
 DISTRICTS_GEOJSON_PATH = ROOT_DIR / "data" / "pakistan_districts.geojson"
 REPORTS_DIR = ROOT_DIR / "reports"
-FIGURES_DIR = REPORTS_DIR / "figures"
+FIGURES_DIR = ROOT_DIR / "figures"
 
 st.set_page_config(
     page_title="AgriShield AI — All 126 Pakistan Districts Risk Dashboard",
